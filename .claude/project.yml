@@ -1,5 +1,5 @@
 project:
-  owner_repo: ronniepinnell/casper
+  owner_repo: UpIceLabs/casper
 services:
   ci: github-actions
 stack:
